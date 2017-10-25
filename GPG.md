@@ -1,5 +1,3 @@
-# GPG
-
 To have a secure secret key is invaluable. It'll allow anyone around you to be absolutely sure it is you they are dealing with, online. It'll allow you to securely access sensitive resources with a relative sense of security.
 
 ### High level overview
